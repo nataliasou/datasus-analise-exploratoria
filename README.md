@@ -36,7 +36,6 @@ Explorar padrões temporais, identificar sazonalidade e analisar o impacto da pa
 
 ## 🛠️ Stack Tecnológica
 
-|---------------------------|-------------------------------------|
 |        Tecnologia         |                Uso                  |
 |---------------------------|-------------------------------------|
 | **Python 3.10+**          | Linguagem principal                 |
@@ -44,7 +43,6 @@ Explorar padrões temporais, identificar sazonalidade e analisar o impacto da pa
 | **Pandas**                | Manipulação de dados                |
 | **Matplotlib/Seaborn**    | Visualizações                       |
 | **Google Cloud Platform** | Armazenamento em Cloud Storage      |
-|---------------------------|-------------------------------------|
 
 ---
 
