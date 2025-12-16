@@ -1,0 +1,32 @@
+# ================================================
+# REQUIREMENTS.TXT - PROJETO 1: ANÁLISE EXPLORATÓRIA
+# ================================================
+
+# Core Data Science
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Database & Data Storage
+duckdb>=0.9.0
+pyarrow>=12.0.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Statistical Analysis
+scipy>=1.11.0
+statsmodels>=0.14.0  # Para decomposição de séries temporais
+
+# Jupyter & Notebook
+jupyter>=1.0.0
+notebook>=7.0.0
+ipykernel>=6.25.0
+
+# Utilities
+python-dateutil>=2.8.2
+pytz>=2023.3
+
+# Google Cloud Platform (OPCIONAL - comentar se não usar)
+# google-cloud-storage>=2.10.0
+# google-auth>=2.22.0
